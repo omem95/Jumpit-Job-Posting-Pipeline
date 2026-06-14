@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment
+.env
+
+# Codex local instructions
+AGENTS.md
+
+# Local database / temporary files
+*.db
+*.sqlite
+*.log
