@@ -9,7 +9,7 @@
 **상세 정리 (블로그)**
 - [1. 파이프라인 구축](https://odmem-95.tistory.com/46) — 수집·적재·정제 과정
 - [2. 분석](https://odmem-95.tistory.com/45) — 질문 정의부터 인사이트·한계까지
-- [2. 가설 검정](https://odmem-95.tistory.com/47) — 카이제곱검정을 활용한 가설 검정
+- [3. 가설 검정](https://odmem-95.tistory.com/47) — 카이제곱검정을 활용한 가설 검정
 
 <img src="outputs/heatmap_filtered.png">
 
