@@ -4,11 +4,12 @@
 구직자가 "무엇을 배워야 하고, 어떤 직무를 함께 지원할 수 있는지" 판단하는 데 도움이 되는 것을 목표로 했습니다.
 
 > MS DataSchool 1기 최종 프로젝트(최우수상)를 개인 프로젝트로 재구성했습니다.
-> 원 프로젝트: https://github.com/miny-genie/MS-DT-SCHOOL-3rd-project-DrawBridge
+> 원 프로젝트: https://github.com/omem95/MS-DTSCHOOL-3rd-DrawBridge
 
 **상세 정리 (블로그)**
 - [1. 파이프라인 구축](https://odmem-95.tistory.com/46) — 수집·적재·정제 과정
-- [2. 분석 과정](https://odmem-95.tistory.com/45) — 질문 정의부터 인사이트·한계까지
+- [2. 분석](https://odmem-95.tistory.com/45) — 질문 정의부터 인사이트·한계까지
+- [2. 가설 검정](https://odmem-95.tistory.com/47) — 카이제곱검정을 활용한 가설 검정
 
 <img src="outputs/heatmap_filtered.png">
 
